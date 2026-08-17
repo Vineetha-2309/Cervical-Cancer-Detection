@@ -1,0 +1,10 @@
+DROP DATABASE IF EXISTS cancer;
+CREATE DATABASE cancer;
+USE cancer;
+
+CREATE TABLE users (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(225),
+    email VARCHAR(225),
+    password VARCHAR(225)
+);

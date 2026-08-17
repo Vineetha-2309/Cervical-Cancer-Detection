@@ -1,0 +1,46 @@
+{% extends 'index.html' %}
+
+{% block navbar %}
+    <nav id="navbar" class="navbar nav-menu">
+        <ul>
+            <li><a href="{{url_for('index')}}" class="nav-link scrollto"><i class="bx bx-home"></i> <span>Home</span></a></li>
+            <li><a href="{{url_for('about')}}" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About</span></a></li>
+            <li><a href="{{url_for('register')}}" class="nav-link scrollto active"><i class="bx bx-file-blank"></i> <span>Register</span></a></li>
+            <li><a href="{{url_for('login')}}" class="nav-link scrollto"><i class="bx bx-book-content"></i> <span>LogIn</span></a></li>
+        </ul>
+    </nav>
+{% endblock %}
+
+{% block content %}
+  <section id="contact" class="contact">
+    <center>
+      <div class="section-title">
+        <h2>Registration</h2>
+      </div>
+      
+      <div class="col-8">
+        <form action="{{url_for('register')}}" method="post" role="form" class="info">
+
+          <div class="form-group">
+            <input style="height: 50px;" type="text" name="name" class="form-control" id="name" placeholder="Name" required pattern="[A-Za-z\s]{1,50}" title="Name should only contain letters and spaces, and must be between 1 and 50 characters long.">
+        </div>
+        
+        <div class="form-group mt-3">
+          <input type="email" class="form-control" id="email" placeholder="Your Email" name="email" required pattern="^[a-zA-Z0-9._%+-]+@(gmail\.com|email\.com)$" title="Please enter a valid email address with @gmail.com or @email.com">
+        </div>
+        
+        <div class="form-group mt-3">
+          <input type="password" class="form-control" id="password" placeholder="Your Password" name="password" required pattern="^(?=.*[A-Za-z])(?=.*\d)(?=.*[!@#$%^&*])[A-Za-z\d!@#$%^&*]{8,}$" title="Password should be at least 8 characters long, with at least one letter, one number, and one special character (!@#$%^&*)">
+        </div>
+        
+        <div class="form-group mt-3">
+            <input style="height: 50px;" type="password" class="form-control" name="c_password" id="c_password" placeholder="Confirm password" required pattern="^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d@$!%*?&]{8,}$" title="Confirm password should match the password entered above and must meet the same criteria.">
+        </div>
+        <br>
+
+          <div class="text-center"><button style="height: 50px; width: 300px;" type="submit" class="btn btn-primary">Submit</button></div>
+        </form>
+      </div>
+    </center>
+  </section>
+{% endblock %}

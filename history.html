@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Prediction History</title>
+
+<link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+
+</head>
+
+<body class="dashbg">
+
+<nav class="navbar2">
+    <h2 class="logo">OncoSense AI</h2>
+
+    <div class="navlinks">
+        <a href="/home2">Home</a>
+        <a href="/prediction">Prediction</a>
+        <a href="/logout">Logout</a>
+    </div>
+</nav>
+
+<div class="dashboard-container">
+
+    <div class="card">
+
+        <h2>Prediction History</h2>
+
+        <table>
+            <tr>
+                <th>Algorithm</th>
+                <th>Risk %</th>
+                <th>Result</th>
+                <th>Date</th>
+            </tr>
+
+            {% for row in history %}
+            <tr>
+                <td>{{row[0]}}</td>
+                <td>{{row[1]}}%</td>
+                <td>{{row[2]}}</td>
+                <td>{{row[3]}}</td>
+            </tr>
+            {% endfor %}
+
+        </table>
+
+    </div>
+
+</div>
+
+</body>
+</html>

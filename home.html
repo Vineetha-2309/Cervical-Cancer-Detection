@@ -1,0 +1,108 @@
+{% extends 'index.html' %}
+
+{% block navbar %}
+    <nav id="navbar" class="navbar nav-menu">
+        <ul>
+            <li><a href="{{url_for('home')}}" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Home</span></a></li>
+            <li><a href="{{url_for('view_data')}}" class="nav-link scrollto"><i class="bx bx-server"></i><span>View Data</span></a></li>
+            <li><a href="{{url_for('algorithm')}}" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Algorithm</span></a></li>
+            <li><a href="{{url_for('prediction')}}" class="nav-link scrollto"><i class="bx bx-bar-chart"></i> <span>Prediction</span></a></li>
+            <li><a href="{{url_for('graph')}}" class="nav-link scrollto"><i class="bx bx-book-content"></i> <span>Graph</span></a></li>
+            <li><a href="{{url_for('index')}}" class="nav-link scrollto"><i class="bx bx-log-out"></i> <span>LogOut</span></a></li>
+
+        </ul>
+    </nav>
+{% endblock %}
+
+{% block content %}
+    <section id="testimonials" class="testimonials section-bg">
+        <div class="container" data-aos="fade-up">
+
+        <div class="section-title" style="text-align:center; padding:60px;">
+    
+            <h1 style="font-size:48px; font-weight:bold; color:#2c3e50;">
+                    CerviSense
+            </h1>
+
+            <h3 style="color:#3498db; margin-top:10px;">
+                  Smart Cervical Health Intelligence Platform
+            </h3>
+
+            <p style="margin-top:20px; font-size:18px; color:#555; max-width:700px; margin:auto;">
+                    A modern digital platform designed to support cervical health screening 
+                    through intelligent analysis and advanced computational techniques.
+            </p>
+
+        </div>
+                <!-- <p>
+                    <i class="bx bxs-quote-alt-left quote-icon-left"></i>
+                    "Empowering Insights, Building Trust: Harnessing Data's Potential for a Brighter Tomorrow, One Byte at a Time. #DataDrivenDecisions"
+                    <i class="bx bxs-quote-alt-right quote-icon-right"></i>
+                </p> -->
+                </div>
+            </div><!-- End testimonial item -->
+
+            <!-- <div class="swiper-slide">
+                <div class="testimonial-item">
+                <img src="/static/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
+                <h3>Feature Extraction</h3>
+                <h4>Extract relevant features from the collected profiles. This may include textual features (e.g., bio descriptions), image features (e.g., profile pictures), network features (e.g., friend/follower connections), and temporal features (e.g., activity timestamps).
+                    Use natural language processing (NLP) techniques for analyzing textual features and computer vision techniques for analyzing image features.</h4>
+                <p>
+                    <i class="bx bxs-quote-alt-left quote-icon-left"></i>
+                    "Unlocking Insights, Empowering Solutions: Transforming Data into Actionable Intelligence with Advanced Feature Extraction Technologies."
+                    <i class="bx bxs-quote-alt-right quote-icon-right"></i>
+                </p>
+                </div> -->
+            </div><!-- End testimonial item -->
+
+            <!-- <div class="swiper-slide">
+                <div class="testimonial-item">
+                <img src="/static/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
+                <h3>Model Training</h3>
+                <h4>Choose appropriate machine learning or deep learning algorithms for classification, such as logistic regression, decision trees, random forests, support vector machines (SVM), or neural networks.
+                    Split the dataset into training and testing sets.
+                    Train the model using the training set and fine-tune hyperparameters to optimize performance.</h4>
+                <p>
+                    <i class="bx bxs-quote-alt-left quote-icon-left"></i>
+                    "Empowering Trust: Training models to discern truth from deception, safeguarding online communities with data-driven accuracy and ethical commitment."
+                    <i class="bx bxs-quote-alt-right quote-icon-right"></i>
+                </p>
+                </div> -->
+            </div><!-- End testimonial item -->
+
+            <!-- <div class="swiper-slide">
+                <div class="testimonial-item">
+                <img src="/static/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
+                <h3>Evaluation</h3>
+                <h4>Evaluate the trained model's performance using the testing set. Common evaluation metrics include accuracy, precision, recall, F1-score, and ROC-AUC.
+                    Conduct cross-validation to ensure the model's generalizability.</h4>
+                <p>
+                    <i class="bx bxs-quote-alt-left quote-icon-left"></i>
+                    "Empowering Trust: Evaluating with Precision, Ensuring Accuracy, and Safeguarding Online Communities with Every Profile Assessment."
+                    <i class="bx bxs-quote-alt-right quote-icon-right"></i>
+                </p>
+                </div> -->
+            </div><!-- End testimonial item -->
+
+            <!-- <div class="swiper-slide">
+                <div class="testimonial-item">
+                <img src="/static/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">
+                <h3>Reporting Mechanism</h3>
+                <h4>Implement a reporting mechanism for users to flag suspicious profiles to the respective social media platforms.
+                    Include options for users to provide additional comments or evidence supporting their suspicions.</h4>
+                <p>
+                    <i class="bx bxs-quote-alt-left quote-icon-left"></i>
+                    "Empower Users, Combat Fakes: Report Suspicious Profiles, Safeguard Your Community. Together, We Keep Social Media Authentic!"
+                    <i class="bx bxs-quote-alt-right quote-icon-right"></i>
+                </p>
+                </div> -->
+            </div><!-- End testimonial item -->
+
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+
+        </div>
+    </section>
+{% endblock %}

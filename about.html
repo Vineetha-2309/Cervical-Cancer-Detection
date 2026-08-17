@@ -1,0 +1,39 @@
+{% extends 'index.html' %}
+
+{% block navbar %}
+    <nav id="navbar" class="navbar nav-menu">
+    <ul>
+        <li><a href="{{url_for('index')}}" class="nav-link scrollto"><i class="bx bx-home"></i> <span>Home</span></a></li>
+        <li><a href="{{url_for('about')}}" class="nav-link scrollto active"><i class="bx bx-user"></i> <span>About</span></a></li>
+        <li><a href="{{url_for('register')}}" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Register</span></a></li>
+        <li><a href="{{url_for('login')}}" class="nav-link scrollto"><i class="bx bx-book-content"></i> <span>LogIn</span></a></li>
+    </ul>
+    </nav>
+{% endblock %}
+
+{% block content %}
+<section id="about" class="about">
+    <div class="container" data-aos="fade-up">
+      <div class="section-title">
+        <h2>About</h2>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-4">
+          <img src="/static/img/screen1.jpg" class="img-fluid" alt="">
+        </div>
+        <div class="col-lg-8 pt-4 pt-lg-0 content">
+          <p>
+            The novel web framework for cervical cancer detection integrates advanced machine learning techniques to revolutionize early diagnosis and treatment.
+            Leveraging deep learning algorithms and large datasets, this system accurately identifies precancerous and cancerous lesions in cervical images, 
+            significantly improving detection rates. The user-friendly web interface ensures accessibility for healthcare professionals, facilitating rapid 
+            and reliable analysis. The framework's robust architecture supports real-time data processing, enhancing its utility in clinical settings. By 
+            combining state-of-the-art technology with practical application, this groundbreaking system aims to reduce cervical cancer mortality through 
+            early, accurate, and efficient detection.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+{% endblock %}

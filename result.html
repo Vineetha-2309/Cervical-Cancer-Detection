@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Prediction Result</title>
+
+<link rel="stylesheet" href="{{ url_for('static',filename='dashboard.css') }}">
+
+</head>
+
+<body>
+
+<div class="resultcard">
+
+<h1>{{risk}} %</h1>
+
+<h2>{{result}}</h2>
+
+<p>{{doctor}}</p>
+
+<div style="margin-top:20px">
+
+<a href="/dashboard" class="btn">Predict Again</a>
+
+<a href="/" class="btn">Home</a>
+
+</div>
+
+
+</body>
+
+</html>

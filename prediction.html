@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Prediction - OncoSense AI</title>
+
+<link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+
+</head>
+
+<body class="dashbg">
+
+<nav class="navbar2">
+    <h2 class="logo">OncoSense AI</h2>
+
+    <div class="navlinks">
+        <a href="/home2">Home</a>
+        <a href="/history">History</a>
+        <a href="/logout">Logout</a>
+    </div>
+</nav>
+
+<div class="dashboard-container">
+
+    <!-- LEFT: FORM -->
+    <div class="card">
+
+        <h2>Prediction</h2>
+
+        <form action="/predict" method="POST">
+
+            <select name="algorithm" required>
+                <option value="RandomForest">Random Forest</option>
+                <option value="AdaBoost">AdaBoost</option>
+                <option value="DecisionTree">Decision Tree</option>
+                <option value="LogisticRegression">Logistic Regression</option>
+                <option value="XGBoost">XGBoost</option>
+                <option value="KNN">K-Nearest Neighbors</option>
+                <option value="GradientBoosting">Gradient Boosting</option>
+                <option value="SVM">Support Vector Machine (SVM)</option>
+                <option value="Stacking">Stacking Classifier</option>
+            </select>
+
+            <input type="number" name="Age" placeholder="Age" required>
+            <input type="number" name="Number of sexual partners" placeholder="Sexual Partners" required>
+            <input type="number" name="First sexual intercourse" placeholder="First Intercourse Age" required>
+            <input type="number" name="Num of pregnancies" placeholder="Pregnancies" required>
+
+            <select name="Smokes">
+                <option value="">Smokes?</option>
+                <option value="0">No</option>
+                <option value="1">Yes</option>
+            </select>
+
+            <select name="Hormonal Contraceptives">
+                <option value="">Contraceptives?</option>
+                <option value="0">No</option>
+                <option value="1">Yes</option>
+            </select>
+
+            <select name="IUD">
+                <option value="">IUD?</option>
+                <option value="0">No</option>
+                <option value="1">Yes</option>
+            </select>
+
+            <select name="STDs">
+                <option value="">STDs?</option>
+                <option value="0">No</option>
+                <option value="1">Yes</option>
+            </select>
+
+            <button type="submit">Predict</button>
+
+        </form>
+
+    </div>
+
+
+    <!-- RIGHT: RESULT -->
+    <div class="card">
+
+        <h2>Result</h2>
+
+        {% if risk %}
+            <h1 style="color:#00e6e6;">{{ risk }}%</h1>
+            <h3>{{ result }}</h3>
+            <p>{{ doctor }}</p>
+        {% else %}
+            <p style="opacity:0.7;">Prediction result will appear here</p>
+        {% endif %}
+
+    </div>
+
+</div>
+</body>
+</html>

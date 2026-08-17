@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Dashboard - OncoSense AI</title>
+
+<link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body class="dashbg">
+
+<!-- NAVBAR -->
+<nav class="navbar2">
+    <h2 class="logo">OncoSense AI</h2>
+
+    <div class="navlinks">
+        <a href="/dashboard"><i class="fa fa-home"></i> Dashboard</a>
+        <a href="#prediction"><i class="fa fa-chart-line"></i> Prediction</a>
+        <a href="/logout"><i class="fa fa-sign-out-alt"></i> Logout</a>
+    </div>
+</nav>
+
+
+<!-- MAIN CONTENT -->
+<div class="dashboard-container">
+
+    <!-- LEFT: PREDICTION FORM -->
+    <div class="card">
+
+        <h2><i class="fa fa-brain"></i> Cancer Prediction</h2>
+
+        <form action="/predict" method="POST">
+
+            <!-- Algorithm -->
+            <select name="algorithm" required>
+                <option value="">Select Algorithm</option>
+                <option value="RandomForest">Random Forest</option>
+                <option value="AdaBoost">AdaBoost</option>
+                <option value="DecisionTree">Decision Tree</option>
+                <option value="LogisticRegression">Logistic Regression</option>
+                <option value="XGBoost">XGBoost</option>
+            </select>
+
+            <!-- Dynamic Inputs -->
+            {% for col in features %}
+                <input type="number" step="0.01" name="{{col}}" placeholder="{{col}}" required>
+            {% endfor %}
+
+            <button type="submit">Predict</button>
+
+        </form>
+
+    </div>
+
+
+    <!-- RIGHT: HISTORY -->
+    <div class="card">
+
+        <h2><i class="fa fa-history"></i> Prediction History</h2>
+
+        <table>
+            <tr>
+                <th>Algorithm</th>
+                <th>Risk %</th>
+                <th>Result</th>
+                <th>Date</th>
+            </tr>
+
+            {% for row in history %}
+            <tr>
+                <td>{{row[0]}}</td>
+                <td>{{row[1]}}%</td>
+                <td>{{row[2]}}</td>
+                <td>{{row[3]}}</td>
+            </tr>
+            {% endfor %}
+
+        </table>
+
+    </div>
+
+</div>
+
+</body>
+</html>

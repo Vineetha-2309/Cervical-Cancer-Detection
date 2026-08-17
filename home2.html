@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Home - OncoSense AI</title>
+
+<link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body class="dashbg">
+
+<!-- NAVBAR -->
+<nav class="navbar2">
+    <h2 class="logo">OncoSense AI</h2>
+
+    <div class="navlinks">
+        <a href="/home2">Home</a>
+        <a href="/prediction">Prediction</a>
+        <a href="/history">History</a>
+        <a href="/logout">Logout</a>
+    </div>
+</nav>
+
+<!-- CONTENT -->
+<div class="dashboard-container">
+
+    <div class="card" style="text-align:center;">
+
+        <h1>Welcome to OncoSense AI</h1>
+
+        <p>
+        This system predicts cervical cancer risk using advanced machine learning models.
+        It helps in early detection and supports medical decision-making.
+        </p>
+
+        <br>
+
+        <a href="/prediction" class="startbtn">
+            <i class="fa fa-brain"></i> Start Prediction
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
